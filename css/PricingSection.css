@@ -1,0 +1,187 @@
+
+/* =====================Pricing Section==================== */
+.pricing-section {
+  padding: 100px 0;
+  background-color: #1e2a38;
+  text-align: center;
+  color: white;
+}
+
+.pricing-header {
+  margin-bottom: 80px;
+  margin-top: 40px;
+}
+
+.pricing-header h1 {
+  font-size: 40px;
+  margin-bottom: 0px;
+}
+
+.pricing-header p {
+    margin-top: 20px;
+  font-size: 32px;
+  color: #cdd3dc;
+}
+
+.features {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 20px; /* space between each .feature */
+}
+
+/* ===================== Cards Container ===================== */
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  align-items: flex-start; 
+  flex-wrap: wrap;
+}
+
+/* ===================== Card ===================== */
+.card {
+  background: white;
+  color: #333;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 260px;
+  padding: 30px; 
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+  align-items: center; /* center align all content */
+}
+.dollar {
+  display: block;
+  text-align: left;
+  width: 100%; /* ensures text-align works */
+}
+.white-card {
+  padding: 30px;
+  display: flex;
+width: 335px;
+padding: 40px;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+border-radius: 10px;
+border: 1px solid #DEDEDE;
+background: var(--light-background, #FFF);
+box-shadow: 0 13px 19px 0 rgba(0, 0, 0, 0.07);
+
+}
+
+.blue-card {
+  /* background: #007bff;
+  color: white;
+  padding: 50px 30px 40px 30px;
+  margin-top: 40px; 
+  z-index: 1;
+  position: relative;
+  margin-bottom: -40px; */
+  display: flex;
+width: 335px;
+padding: 83px 40px;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+background: #007bff;
+margin-bottom: -40px;
+z-index: 1;
+  position: relative;
+  margin-top: -40px
+}
+
+/* Card Titles & Subtitle */
+.card-title h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  text-align: center; /* center title */
+}
+
+.card-subtitle p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #374754;
+  margin: 0;
+  text-align: center; /* center subtitle */
+}
+
+/* ===================== Price Section ===================== */
+.card-price {
+  display: flex;
+  justify-content: center; /* center entire price section */
+  align-items: center;
+  gap: 10px; /* gap between left and right div */
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.card-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center $ / Per Month */
+  gap: 4px;
+}
+
+.card-left .dollar {
+  font-size: 20px;
+  font-weight: 700;
+  align-items: left;
+  color:black;
+}
+
+.card-left .per-month {
+  font-size: 16px;
+  font-weight: 500;
+  color:black;
+}
+
+.card-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-right .main-price {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--text, #252B42);
+}
+
+/* Blue Card Overrides */
+.blue-card .card-left .dollar,
+.blue-card .card-left .per-month,
+.blue-card .card-right .main-price {
+  color: white;
+}
+
+
+/* ===================== Buttons ===================== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.white-card .btn {
+  background: #007bff;
+  color: white;
+}
+
+.blue-card .btn {
+  background: white;
+  color: #007bff;
+}
+
+/* ===================== Hover ===================== */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+

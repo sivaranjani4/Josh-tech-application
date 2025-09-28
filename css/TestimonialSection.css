@@ -1,0 +1,142 @@
+
+:root {
+  --text: #252B42;
+  --second-text: #374754;
+  --blue: #007bff;
+  --white: #ffffff;
+}
+.testimonial-section
+{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center children horizontally */
+  padding: 80px 0;
+  gap: 80px;
+  width: 100%;
+  max-width: 1200px;   /* constrain width */
+  margin: 0 auto; 
+}
+.main-container {
+  display: flex;
+  padding: 60px 0; /* reduce from 100px to 60px to move section up */
+  flex-direction: column;
+  align-items: center;
+  gap: 60px; /* reduce from 80px if needed */
+  align-self: stretch;
+}
+
+.testimonial-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  max-width: 1440px;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.testimonial-title {
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 55px;
+  letter-spacing: 0.2px;
+  color: var(--text);
+}
+
+/* Slider wrapper */
+.testimonial-slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.testimonial-wrapper {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+/* Each testimonial */
+.testimonial-item {
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* ✅ center everything */
+  gap: 30px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.testimonial-item img.testimonial-main-img {
+  width: 150px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.testimonial-text {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 40px;
+  color: var(--second-text);
+  max-width: 600px;
+  text-align: center;  
+}
+
+.testimonial-client {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* ✅ center John Doe block */
+  gap: 15px;
+}
+
+.client-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.client-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.client-name {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 23px;
+  color: var(--second-text);
+}
+
+.client-role {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
+}
+
+/* Dots section */
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.dot {
+  width: 14px;         /* ✅ small circles */
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--blue);   /* inactive */
+  border: 2px solid var(--blue);   /* blue outline */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: var(--white);  /* active = white inside */
+}
+

@@ -1,0 +1,115 @@
+/* ================= VIDEO SECTION ================= */
+.video-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 0px 20px;
+  margin: 0 auto;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.video-wrap {
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16/9;
+  position: relative;
+  border-radius: 20px;
+  background: lightgray url('assets/images/frontbg.png') center / cover no-repeat; /* thumbnail */
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.5s ease; /* smooth fade of thumbnail */
+}
+
+/* When video is playing, remove thumbnail */
+.video-wrap.playing {
+  background: none;
+}
+
+/* Video hidden initially */
+.video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block; /* always displayed, thumbnail is background */
+  z-index: 1;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: #1e90ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  cursor: pointer;
+  z-index: 2;
+  transition: opacity 0.3s ease;
+}
+
+.play-btn.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-left: 22px solid white;
+  margin-left: 4px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 1024px) {
+  .video-section {
+    padding: 30px 15px;
+  }
+
+  .video-wrap {
+    max-width: 90%;
+    border-radius: 15px;
+  }
+
+  .video-wrap video {
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .video-section {
+    padding: 20px 10px;
+    margin: 20px 0;
+  }
+
+  .video-wrap {
+    max-width: 95%;
+    border-radius: 12px;
+  }
+
+  .video-wrap video {
+    border-radius: 12px;
+  }
+
+  .play-btn {
+    width: 60px;
+    height: 60px;
+  }
+
+  .play-icon {
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 16px solid white;
+    margin-left: 3px;
+  }
+}

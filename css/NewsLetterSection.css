@@ -1,0 +1,453 @@
+/* Main container */
+.main-container {
+  display: flex;
+  padding: 80px 82px; /* reduced top/bottom padding */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;           /* spacing between inner items */
+  align-self: stretch;
+  background: #FFF;
+  margin-top: 50px;    /* reduced gap from previous section */
+}
+
+/* Laptop page container */
+.lap-page-container {
+  display: flex;
+  padding: 100px 82px; /* reduced padding */
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  background: #FFF;
+}
+
+/* Inner container for left & right content */
+.inner-container {
+  display: flex;
+  
+  width: 90%;
+}
+
+/* Left container */
+.left-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 40px; /* reduced gap between heading, subheading, button */
+}
+
+/* Text alignment */
+.heading-text,
+.subheading-text {
+  text-align: left;
+}
+
+/* Left & right containers general */
+.left-container,
+.right-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px; /* reduced from 60px */
+}
+
+/* Heading styles */
+.heading-text {
+  color: var(--text, #252B42);
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 55px; /* 114.583% */
+  letter-spacing: 0.2px;
+}
+
+/* Subheading styles */
+.subheading-text {
+  color: var(--second-text, #374754);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 36px; /* reduced from 40px */
+  letter-spacing: 0.2px;
+}
+
+/* Button container */
+.button-container {
+  display: flex;
+  width: 236px;
+  padding: 12px 0; /* reduced padding */
+  flex-direction: column;
+  align-items: flex-start; /* aligns button left with text */
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px 0; /* reduced padding */
+  border: none;
+  border-radius: 35px;
+  background: var(--Primary, #2091F9);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Right container */
+.right-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.right-container img {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+/* Laptop container */
+.laptop-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* Screen background + screen */
+.screen-bg-wrapper {
+  width: 500px;
+  height: 320px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.laptop-screen {
+  width: 481.421px;
+  height: 300.859px;
+  object-fit: cover;
+  border: 2px solid #9FA2A5;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Grip + base wrapper */
+.laptop-bottom-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px; /* slight overlap for realism */
+}
+
+.laptop-grip {
+  width: 600px; /* extended width */
+  height: 7.738px;
+  border-radius: 4px;
+  background: linear-gradient(
+    to right,
+    #d3d3d3 0%,
+    #d3d3d3 35%,
+    #4d4d4d 35%,
+    #4d4d4d 65%,
+    #d3d3d3 65%,
+    #d3d3d3 100%
+  );
+}
+
+.laptop-base {
+  width: 600px;
+  height: 7.269px;
+  background-color: #4d4d4d;
+  border-radius: 0 0 4px 4px;
+  margin-top: 0;
+}
+
+/* ================= SUBSCRIBE SECTION ================= */
+.subscribe-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 82px;       /* match main-container / laptop-container */
+  background: #fff;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+/* Parent container to keep left and right side by side */
+.parent-container {
+  display: flex;
+  width: 1440px;
+  padding: 43px 0;
+  flex-direction: row;      
+  align-items: flex-start;  
+  justify-content: space-between; 
+  gap: 80px;                 /* horizontal gap between left and right */
+  flex-wrap: nowrap;          /* prevent stacking */
+}
+
+/* Remove mobile stacking */
+@media (max-width: 768px) {
+
+  .parent-container {
+    flex-direction: row;     /* keep horizontal layout */
+    gap: 40px;               /* reduce gap a bit on small screens if needed */
+    overflow-x: auto;        /* allows scrolling if container overflows screen */
+  }
+}
+
+/* Optional: prevent illustration/content from shrinking too much */
+.subscribe-illustration,
+.subscribe-content {
+  flex: 0 0 50%; /* take 50% width each */
+}
+
+/* === Illustration / Image === */
+.subscribe-illustration {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.subscribe-illustration img {
+  max-width: 100%;
+  height: auto;
+}
+
+.subscribe-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 64px; 
+}
+.news{
+    color: var(--text, #252B42);
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 28px;
+letter-spacing: 0.1px;
+}
+
+.subscribe-tagline {
+  color: var(--text, #252B42);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: 0.1px;
+}
+
+
+.subscribe-title {
+  color: var(--text, #252B42);
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 55px;
+  letter-spacing: 0.2px;
+}
+
+
+.subscribe-description {
+  color: var(--second-text, #374754);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+}
+
+
+.subscribe-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+
+.subscribe-form input {
+  display: flex;
+  padding: 19px 38px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 39px;
+  border: 1px solid #E8E8E8;
+  background: #F4F4F4;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.1px;
+  color: var(--Background, #18171D);
+  outline: none;
+}
+
+
+.subscribe-button {
+  display: flex;
+  padding: 19px 38px;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  border-radius: 35px;
+  border: none;
+  background: var(--Primary, #2091F9);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+.inner-container,
+.parent-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.subscribe-illustration img,
+.right-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+@media (max-width: 1024px) {
+  .heading-text {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  .subheading-text {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .inner-container {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    align-items: center;
+  }
+  .left-container,
+  .right-container {
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .parent-container {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+  }
+  .subscribe-content {
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+  .subscribe-form input,
+  .subscribe-button {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .screen-bg-wrapper {
+    width: 80%;
+    max-width: 400px;
+    height: auto;
+  }
+  .laptop-screen {
+    width: 100%;
+    height: auto;
+  }
+  .laptop-grip,
+  .laptop-base {
+    width: 80%;
+    max-width: 400px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .main-container,
+  .lap-page-container,
+  .subscribe-section {
+    padding: 40px 20px;
+    flex-direction: column ;
+  }
+
+  .heading-text {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .subheading-text {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .subscribe-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .subscribe-description {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .screen-bg-wrapper {
+    max-width: 300px;
+  }
+  .laptop-grip,
+  .laptop-base {
+    max-width: 300px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .heading-text {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .subheading-text {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .subscribe-title {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .subscribe-description {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .subscribe-form input,
+  .subscribe-button {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+
+  .screen-bg-wrapper {
+    max-width: 240px;
+  }
+  .laptop-grip,
+  .laptop-base {
+    max-width: 240px;
+  }
+}
